@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.env
+data/
+*.pth
+*.ckpt
+*.pt
+.vscode/
+.idea/
+.DS_Store
